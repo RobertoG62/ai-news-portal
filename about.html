@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI News Engine | אודות</title>
+  <meta name="description" content="אודות מנוע חדשות AI - סיקור מגמות טכנולוגיה ובינה מלאכותית">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: '#C9A84C',
+            'gold-light': '#E8D48B',
+            dark: '#0A0A0A',
+            cream: '#FAFAFA',
+            'warm-gray': '#F5F3EF',
+            charcoal: '#1A1A1A',
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            body: ['Inter', 'sans-serif'],
+            accent: ['Cormorant Garamond', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-cream text-dark font-body">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="font-accent text-2xl tracking-[0.2em] text-white hover:text-gold transition-colors duration-300">
+          AI NEWS
+        </a>
+        <div class="hidden md:flex items-center gap-10">
+          <a href="index.html" class="text-sm tracking-[0.15em] uppercase text-white/80 hover:text-gold transition-colors duration-300">ראשי</a>
+          <a href="archive.html" class="text-sm tracking-[0.15em] uppercase text-white/80 hover:text-gold transition-colors duration-300">ארכיון</a>
+          <a href="about.html" class="text-sm tracking-[0.15em] uppercase text-gold">אודות</a>
+        </div>
+        <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-2 z-50">
+          <span class="menu-line w-6 h-[1.5px] bg-white"></span>
+          <span class="menu-line w-6 h-[1.5px] bg-white"></span>
+          <span class="menu-line w-4 h-[1.5px] bg-white mr-auto"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="md:hidden fixed inset-0 bg-charcoal/98 z-40 flex flex-col items-center justify-center gap-8 opacity-0 invisible pointer-events-none">
+      <a href="index.html" class="font-display text-2xl text-white/80 hover:text-gold tracking-[0.1em] transition-colors">ראשי</a>
+      <a href="archive.html" class="font-display text-2xl text-white/80 hover:text-gold tracking-[0.1em] transition-colors">ארכיון</a>
+      <a href="about.html" class="font-display text-2xl text-gold tracking-[0.1em]">אודות</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="bg-charcoal pt-32 pb-24 px-6 text-center">
+    <p class="font-accent text-gold text-sm tracking-[0.3em] uppercase mb-4 animate-fade-in">אודות הפרויקט</p>
+    <h1 class="font-display text-4xl md:text-6xl text-white tracking-[0.05em] mb-6 animate-fade-in-delay">AI News Engine</h1>
+    <div class="w-16 h-[1px] bg-gold mx-auto mb-8 animate-line-expand"></div>
+    <p class="font-body text-white/60 text-lg max-w-2xl mx-auto leading-relaxed animate-fade-in-delay-2">
+      מנוע חדשות AI אוטומטי שסורק, מנתח ומציג את המגמות החמות ביותר בעולם הבינה המלאכותית
+    </p>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="py-24 md:py-32 px-6 lg:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-20" data-animate>
+        <p class="font-accent text-gold text-sm tracking-[0.3em] uppercase mb-4">הטכנולוגיה</p>
+        <h2 class="font-display text-3xl md:text-4xl tracking-[0.05em]">איך זה עובד</h2>
+        <div class="w-12 h-[1px] bg-gold mx-auto mt-6"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
+        <!-- Step 1 -->
+        <div class="bg-white p-8 text-center" data-animate>
+          <div class="w-14 h-14 mx-auto mb-6 bg-gold/10 flex items-center justify-center">
+            <span class="text-gold font-display text-2xl">1</span>
+          </div>
+          <h3 class="font-display text-lg tracking-[0.05em] mb-3">סריקת מקורות</h3>
+          <p class="text-dark/50 text-sm leading-relaxed">
+            Full Scout סורק ערוצי YouTube וטלגרם ומזהה את הנושאים החמים ביותר בתחום ה-AI
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-white p-8 text-center" data-animate>
+          <div class="w-14 h-14 mx-auto mb-6 bg-gold/10 flex items-center justify-center">
+            <span class="text-gold font-display text-2xl">2</span>
+          </div>
+          <h3 class="font-display text-lg tracking-[0.05em] mb-3">ניתוח מגמות</h3>
+          <p class="text-dark/50 text-sm leading-relaxed">
+            Claude AI מנתח את הנתונים ומפיק דוח מגמות מובנה עם סיכום מנהלים, טרנדים ומקורות
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-white p-8 text-center" data-animate>
+          <div class="w-14 h-14 mx-auto mb-6 bg-gold/10 flex items-center justify-center">
+            <span class="text-gold font-display text-2xl">3</span>
+          </div>
+          <h3 class="font-display text-lg tracking-[0.05em] mb-3">יצירת ויזואלים</h3>
+          <p class="text-dark/50 text-sm leading-relaxed">
+            Nano Banana Poster מייצר תמונות מותאמות לכל מאמר באמצעות Google Gemini
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="bg-white p-8 text-center" data-animate>
+          <div class="w-14 h-14 mx-auto mb-6 bg-gold/10 flex items-center justify-center">
+            <span class="text-gold font-display text-2xl">4</span>
+          </div>
+          <h3 class="font-display text-lg tracking-[0.05em] mb-3">פרסום אוטומטי</h3>
+          <p class="text-dark/50 text-sm leading-relaxed">
+            האתר נבנה ומתפרסם באופן אוטומטי ב-GitHub Pages ומתעדכן עם כל דוח חדש
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECH STACK ===== -->
+  <section class="py-24 md:py-32 px-6 lg:px-12 bg-warm-gray">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-16" data-animate>
+        <p class="font-accent text-gold text-sm tracking-[0.3em] uppercase mb-4">סטאק טכנולוגי</p>
+        <h2 class="font-display text-3xl md:text-4xl tracking-[0.05em]">מבוסס על Claude Code Skills</h2>
+        <div class="w-12 h-[1px] bg-gold mx-auto mt-6"></div>
+      </div>
+
+      <div class="space-y-6" data-animate>
+        <div class="bg-white p-6 flex items-center gap-6">
+          <span class="text-2xl flex-shrink-0">🔍</span>
+          <div>
+            <h3 class="font-display text-lg mb-1">Full Scout</h3>
+            <p class="text-dark/50 text-sm">סריקת מגמות מ-YouTube וטלגרם עם ניתוח AI</p>
+          </div>
+        </div>
+        <div class="bg-white p-6 flex items-center gap-6">
+          <span class="text-2xl flex-shrink-0">🎨</span>
+          <div>
+            <h3 class="font-display text-lg mb-1">Nano Banana Poster</h3>
+            <p class="text-dark/50 text-sm">יצירת תמונות באמצעות Google Gemini AI</p>
+          </div>
+        </div>
+        <div class="bg-white p-6 flex items-center gap-6">
+          <span class="text-2xl flex-shrink-0">💎</span>
+          <div>
+            <h3 class="font-display text-lg mb-1">Luxury Site Skill</h3>
+            <p class="text-dark/50 text-sm">עיצוב Cyber-Noir מינימליסטי עם Tailwind CSS</p>
+          </div>
+        </div>
+        <div class="bg-white p-6 flex items-center gap-6">
+          <span class="text-2xl flex-shrink-0">🚀</span>
+          <div>
+            <h3 class="font-display text-lg mb-1">GH Pages Deploy</h3>
+            <p class="text-dark/50 text-sm">פרסום אוטומטי ב-GitHub Pages</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="bg-charcoal py-24 px-6 text-center" data-animate>
+    <p class="font-accent text-gold text-sm tracking-[0.3em] uppercase mb-6">התעדכן</p>
+    <h2 class="font-display text-3xl md:text-4xl text-white tracking-[0.05em] mb-8">עקוב אחרי הטרנדים האחרונים</h2>
+    <a href="index.html" class="border border-gold/50 text-gold px-10 py-3 text-sm tracking-[0.2em] uppercase hover:bg-gold hover:text-charcoal transition-all duration-300 inline-block">
+      לחדשות האחרונות
+    </a>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-charcoal border-t border-white/5 py-16 px-6 lg:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        <a href="index.html" class="font-accent text-2xl tracking-[0.2em] text-gold">AI NEWS</a>
+        <div class="flex items-center gap-8">
+          <a href="index.html" class="text-white/50 text-sm tracking-[0.1em] hover:text-gold transition-colors">ראשי</a>
+          <a href="archive.html" class="text-white/50 text-sm tracking-[0.1em] hover:text-gold transition-colors">ארכיון</a>
+          <a href="about.html" class="text-white/50 text-sm tracking-[0.1em] hover:text-gold transition-colors">אודות</a>
+        </div>
+        <p class="text-white/30 text-xs tracking-[0.1em]">© 2026 AI News Engine</p>
+      </div>
+      <div class="w-full h-[1px] bg-white/10 mt-10"></div>
+      <p class="text-white/20 text-xs text-center mt-6 tracking-[0.15em]">POWERED BY CLAUDE CODE SKILLS</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

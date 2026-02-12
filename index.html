@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI News Engine | חדשות AI ומגמות טכנולוגיה</title>
+  <meta name="description" content="מנוע חדשות AI - סיקור מגמות טכנולוגיה ובינה מלאכותית">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: '#C9A84C',
+            'gold-light': '#E8D48B',
+            dark: '#0A0A0A',
+            cream: '#FAFAFA',
+            'warm-gray': '#F5F3EF',
+            charcoal: '#1A1A1A',
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            body: ['Inter', 'sans-serif'],
+            accent: ['Cormorant Garamond', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-cream text-dark font-body">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="index.html" class="font-accent text-2xl tracking-[0.2em] text-white hover:text-gold transition-colors duration-300">
+          AI NEWS
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center gap-10">
+          <a href="index.html" class="text-sm tracking-[0.15em] uppercase text-gold">ראשי</a>
+          <a href="archive.html" class="text-sm tracking-[0.15em] uppercase text-white/80 hover:text-gold transition-colors duration-300">ארכיון</a>
+          <a href="about.html" class="text-sm tracking-[0.15em] uppercase text-white/80 hover:text-gold transition-colors duration-300">אודות</a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-2 z-50">
+          <span class="menu-line w-6 h-[1.5px] bg-white"></span>
+          <span class="menu-line w-6 h-[1.5px] bg-white"></span>
+          <span class="menu-line w-4 h-[1.5px] bg-white mr-auto"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden fixed inset-0 bg-charcoal/98 z-40 flex flex-col items-center justify-center gap-8 opacity-0 invisible pointer-events-none">
+      <a href="index.html" class="font-display text-2xl text-gold tracking-[0.1em]">ראשי</a>
+      <a href="archive.html" class="font-display text-2xl text-white/80 hover:text-gold tracking-[0.1em] transition-colors">ארכיון</a>
+      <a href="about.html" class="font-display text-2xl text-white/80 hover:text-gold tracking-[0.1em] transition-colors">אודות</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero-section" class="relative min-h-screen w-full overflow-hidden">
+    <!-- Background Image -->
+    <div class="absolute inset-0">
+      <div id="hero-image" class="w-full h-full bg-charcoal image-placeholder"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/70"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative h-screen flex flex-col items-center justify-center text-center px-6">
+      <p id="hero-category" class="font-accent text-gold text-lg tracking-[0.3em] mb-6 animate-fade-in"></p>
+      <h1 id="hero-headline" class="font-display text-4xl md:text-6xl lg:text-7xl text-white tracking-[0.05em] mb-4 max-w-4xl animate-fade-in-delay"></h1>
+      <div class="w-16 h-[1px] bg-gold my-6 animate-line-expand"></div>
+      <p id="hero-excerpt" class="font-body text-white/70 text-lg max-w-2xl leading-relaxed animate-fade-in-delay-2"></p>
+      <a id="hero-cta" href="#" class="mt-10 border border-gold/60 text-gold px-8 py-3 text-sm tracking-[0.2em] uppercase hover:bg-gold hover:text-charcoal transition-all duration-300 animate-fade-in-delay-2">
+        קרא עוד
+      </a>
+
+      <!-- Scroll Indicator -->
+      <div class="absolute bottom-10 flex flex-col items-center gap-2 animate-bounce-slow">
+        <span class="text-white/40 text-xs tracking-[0.2em] uppercase font-body">גלול למטה</span>
+        <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ARTICLES FEED ===== -->
+  <section class="py-24 md:py-32 px-6 lg:px-12">
+    <div class="max-w-7xl mx-auto">
+      <!-- Section Header -->
+      <div class="text-center mb-20" data-animate>
+        <p class="font-accent text-gold text-sm tracking-[0.3em] uppercase mb-4">מגמות ועדכונים</p>
+        <h2 class="font-display text-3xl md:text-4xl tracking-[0.05em]">חדשות אחרונות</h2>
+        <div class="w-12 h-[1px] bg-gold mx-auto mt-6"></div>
+      </div>
+
+      <!-- Articles Grid -->
+      <div id="articles-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+        <!-- Populated by feed.js -->
+      </div>
+
+      <!-- View All CTA -->
+      <div class="text-center mt-16" data-animate>
+        <a href="archive.html" class="border border-gold/50 text-gold px-10 py-3 text-sm tracking-[0.2em] uppercase hover:bg-gold hover:text-charcoal transition-all duration-300 inline-block">
+          כל המאמרים
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-charcoal py-16 px-6 lg:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        <!-- Logo -->
+        <a href="index.html" class="font-accent text-2xl tracking-[0.2em] text-gold">AI NEWS</a>
+
+        <!-- Links -->
+        <div class="flex items-center gap-8">
+          <a href="index.html" class="text-white/50 text-sm tracking-[0.1em] hover:text-gold transition-colors">ראשי</a>
+          <a href="archive.html" class="text-white/50 text-sm tracking-[0.1em] hover:text-gold transition-colors">ארכיון</a>
+          <a href="about.html" class="text-white/50 text-sm tracking-[0.1em] hover:text-gold transition-colors">אודות</a>
+        </div>
+
+        <!-- Copyright -->
+        <p class="text-white/30 text-xs tracking-[0.1em]">© 2026 AI News Engine</p>
+      </div>
+      <div class="w-full h-[1px] bg-white/10 mt-10"></div>
+      <p class="text-white/20 text-xs text-center mt-6 tracking-[0.15em]">POWERED BY CLAUDE CODE SKILLS</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/feed.js"></script>
+</body>
+</html>

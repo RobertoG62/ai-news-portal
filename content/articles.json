@@ -1,0 +1,209 @@
+{
+  "articles": [
+    {
+      "id": "2026-02-12",
+      "date": "2026-02-12",
+      "dateHebrew": "12 פברואר 2026",
+      "category": "Language Models",
+      "categoryEmoji": "🤖",
+      "headline": "GPT-5 משנה את הכללים: עידן חדש למודלי שפה",
+      "excerpt": "השבוע חווינו רעידת אדמה בעולם ה-AI עם שחרור GPT-5, מודל השפה המתקדם ביותר של OpenAI, לצד התקדמויות משמעותיות בתחום הרובוטיקה...",
+      "executiveSummary": "השבוע חווינו רעידת אדמה בעולם ה-AI עם שחרור GPT-5, מודל השפה המתקדם ביותר של OpenAI. במקביל, חברת Unitree הסינית הציגה רובוט הומנואידי חדש שמסוגל לבצע משימות מורכבות. בנוסף, Google השיקה את Gemini 3 Pro עם יכולות מולטי-מודאליות מרשימות.",
+      "trends": [
+        {
+          "number": 1,
+          "emoji": "🚀",
+          "title": "GPT-5 משוחרר לציבור",
+          "description": "OpenAI השיקה את GPT-5 עם יכולות חסרות תקדים בהבנת שפה, כולל תמיכה מלאה ב-32 שפות, חלון הקשר של 1 מיליון טוקנים, ויכולת reasoning מתקדמת שמשאירה את המתחרים מאחור.",
+          "sources": [
+            { "type": "YouTube", "title": "GPT-5 First Look - Everything You Need to Know", "url": "https://youtube.com/watch?v=example1" },
+            { "type": "YouTube", "title": "GPT-5 vs Claude 4 - The Ultimate Comparison", "url": "https://youtube.com/watch?v=example2" }
+          ]
+        },
+        {
+          "number": 2,
+          "emoji": "🤖",
+          "title": "רובוט Unitree G2 מציג יכולות מדהימות",
+          "description": "חברת Unitree הסינית הציגה את G2, רובוט הומנואידי שמסוגל לרוץ, לקפוץ ולבצע משימות עדינות כמו מזיגת קפה. המחיר: פחות מ-30,000 דולר.",
+          "sources": [
+            { "type": "YouTube", "title": "Unitree G2 Robot Demo - Mind Blowing!", "url": "https://youtube.com/watch?v=example3" },
+            { "type": "Telegram", "title": "AI News Channel - Unitree G2 Launch", "url": "https://t.me/example" }
+          ]
+        },
+        {
+          "number": 3,
+          "emoji": "🌐",
+          "title": "Google Gemini 3 Pro עם יכולות מולטי-מודאליות",
+          "description": "Google השיקה את Gemini 3 Pro עם יכולות מתקדמות בעיבוד תמונה, וידאו וטקסט בו-זמנית. המודל מציג ביצועים מרשימים במיוחד בניתוח מסמכים מורכבים.",
+          "sources": [
+            { "type": "YouTube", "title": "Gemini 3 Pro Deep Dive", "url": "https://youtube.com/watch?v=example4" }
+          ]
+        }
+      ],
+      "recommendations": [
+        "השוואה מעמיקה בין GPT-5, Claude 4 ו-Gemini 3 Pro",
+        "מדריך מעשי לשימוש ב-GPT-5 API לפיתוח אפליקציות",
+        "סקירת שוק הרובוטיקה ב-2026: מגמות ותחזיות"
+      ],
+      "images": {
+        "hero": "images/hero/2026-02-12.jpg",
+        "featured": "images/articles/2026-02-12.jpg",
+        "thumbnail": "images/thumbnails/2026-02-12.jpg"
+      },
+      "readingTime": "5 דקות קריאה"
+    },
+    {
+      "id": "2026-02-05",
+      "date": "2026-02-05",
+      "dateHebrew": "5 פברואר 2026",
+      "category": "AI Tools",
+      "categoryEmoji": "🛠️",
+      "headline": "כלי AI חדשים שמשנים את עולם העבודה",
+      "excerpt": "שבוע עמוס בהשקות חדשות: Cursor 2.0 משדרג את חוויית הפיתוח, Midjourney V7 מציג יכולות ריאליסטיות חסרות תקדים, ו-Notion AI הופך לעוזר אישי מלא...",
+      "executiveSummary": "שבוע עמוס בהשקות כלים חדשים. Cursor 2.0 משדרג את חוויית הפיתוח עם auto-complete מתקדם ויכולת כתיבת קוד מלא. Midjourney V7 מציג יכולות ריאליסטיות חסרות תקדים ביצירת תמונות. Notion AI הופך לעוזר אישי מלא עם יכולת לנהל פרויקטים באופן עצמאי.",
+      "trends": [
+        {
+          "number": 1,
+          "emoji": "💻",
+          "title": "Cursor 2.0 - מהפכה בפיתוח תוכנה",
+          "description": "Cursor 2.0 מציג יכולות auto-complete מתקדמות שמבינות את כל הקוד בפרויקט. הגרסה החדשה כוללת תמיכה ב-multi-file editing ויכולת לכתוב טסטים אוטומטית.",
+          "sources": [
+            { "type": "YouTube", "title": "Cursor 2.0 Review - Is It Worth the Hype?", "url": "https://youtube.com/watch?v=example5" }
+          ]
+        },
+        {
+          "number": 2,
+          "emoji": "🎨",
+          "title": "Midjourney V7 - ריאליזם ברמה חדשה",
+          "description": "Midjourney V7 מציג קפיצת מדרגה בריאליזם של תמונות מיוצרות. המודל החדש מסוגל ליצור תמונות שכמעט בלתי אפשרי להבדיל מצילום אמיתי.",
+          "sources": [
+            { "type": "YouTube", "title": "Midjourney V7 vs Photography - Can You Tell?", "url": "https://youtube.com/watch?v=example6" },
+            { "type": "Telegram", "title": "AI Art Channel - MJ V7 Examples", "url": "https://t.me/example2" }
+          ]
+        },
+        {
+          "number": 3,
+          "emoji": "📋",
+          "title": "Notion AI כעוזר פרויקטים אוטונומי",
+          "description": "Notion AI קיבל שדרוג משמעותי והפך לעוזר אישי שמסוגל לנהל פרויקטים, לתזמן משימות ולכתוב סיכומים באופן אוטומטי מתוך תוכן קיים.",
+          "sources": [
+            { "type": "YouTube", "title": "Notion AI Agent - Full Walkthrough", "url": "https://youtube.com/watch?v=example7" }
+          ]
+        }
+      ],
+      "recommendations": [
+        "השוואה בין Cursor, GitHub Copilot ו-Windsurf ב-2026",
+        "גלריית Midjourney V7: הדימויים המרשימים ביותר",
+        "איך Notion AI יכול לחסוך 10 שעות שבועיות"
+      ],
+      "images": {
+        "hero": "images/hero/2026-02-05.jpg",
+        "featured": "images/articles/2026-02-05.jpg",
+        "thumbnail": "images/thumbnails/2026-02-05.jpg"
+      },
+      "readingTime": "4 דקות קריאה"
+    },
+    {
+      "id": "2026-01-29",
+      "date": "2026-01-29",
+      "dateHebrew": "29 ינואר 2026",
+      "category": "Research",
+      "categoryEmoji": "🔬",
+      "headline": "פריצות דרך במחקר AI: מ-AGI ועד ביולוגיה חישובית",
+      "excerpt": "שבוע של פרסומים מדעיים מרשימים: DeepMind מציגה ארכיטקטורה חדשה שמקרבת אותנו ל-AGI, ומודל חדש מנבא מבנה חלבונים בדיוק חסר תקדים...",
+      "executiveSummary": "שבוע של פריצות דרך מדעיות. DeepMind פרסמה מאמר על ארכיטקטורת Gemini Ultra שמציגה יכולות reasoning קרובות לרמה אנושית. במקביל, מודל AlphaFold 4 מנבא מבנה חלבונים עם אחוזי דיוק של 99.2%. בנוסף, MIT פרסמה מחקר חדש על למידה מתמשכת שפותרת את בעיית השכחה הקטסטרופלית.",
+      "trends": [
+        {
+          "number": 1,
+          "emoji": "🧠",
+          "title": "DeepMind מתקרבת ל-AGI",
+          "description": "מאמר חדש של DeepMind מציג ארכיטקטורה שמשלבת reasoning, תכנון וזיכרון ארוך-טווח. התוצאות מראות ביצועים ברמה אנושית ב-87% ממשימות ה-benchmark.",
+          "sources": [
+            { "type": "YouTube", "title": "DeepMind's Path to AGI - Paper Explained", "url": "https://youtube.com/watch?v=example8" }
+          ]
+        },
+        {
+          "number": 2,
+          "emoji": "🧬",
+          "title": "AlphaFold 4 - דיוק חסר תקדים",
+          "description": "AlphaFold 4 מציג שיפור דרמטי בניבוי מבנה חלבונים, עם דיוק של 99.2%. הכלי כעת יכול גם לנבא אינטראקציות בין חלבונים ומולקולות קטנות.",
+          "sources": [
+            { "type": "YouTube", "title": "AlphaFold 4 Breakthrough Explained", "url": "https://youtube.com/watch?v=example9" },
+            { "type": "YouTube", "title": "How AlphaFold 4 Will Change Drug Discovery", "url": "https://youtube.com/watch?v=example10" }
+          ]
+        },
+        {
+          "number": 3,
+          "emoji": "📚",
+          "title": "MIT פותרת את בעיית השכחה הקטסטרופלית",
+          "description": "חוקרים מ-MIT פיתחו שיטה חדשה ללמידה מתמשכת שמאפשרת למודלים ללמוד משימות חדשות מבלי לשכוח ידע קודם. זו בעיה שהטרידה את התחום כבר שנים.",
+          "sources": [
+            { "type": "YouTube", "title": "Continual Learning Solved? MIT's New Approach", "url": "https://youtube.com/watch?v=example11" }
+          ]
+        }
+      ],
+      "recommendations": [
+        "סקירה: מה נותר בדרך ל-AGI אמיתי",
+        "איך AlphaFold 4 ישפיע על תעשיית התרופות",
+        "הסבר פשוט: מהי למידה מתמשכת ולמה היא חשובה"
+      ],
+      "images": {
+        "hero": "images/hero/2026-01-29.jpg",
+        "featured": "images/articles/2026-01-29.jpg",
+        "thumbnail": "images/thumbnails/2026-01-29.jpg"
+      },
+      "readingTime": "6 דקות קריאה"
+    },
+    {
+      "id": "2026-01-22",
+      "date": "2026-01-22",
+      "dateHebrew": "22 ינואר 2026",
+      "category": "Industry News",
+      "categoryEmoji": "📰",
+      "headline": "עליית סין בתחום ה-AI: DeepSeek ומלחמת הצ'יפים",
+      "excerpt": "סין ממשיכה להדביק את הפער: DeepSeek V3 מציג ביצועים מרשימים, NVIDIA חושפת את H200, ורגולציה חדשה באירופה עלולה לשנות את כל התעשייה...",
+      "executiveSummary": "סין ממשיכה להפתיע עם DeepSeek V3 שמציג ביצועים תחרותיים למודלים אמריקאיים. NVIDIA חשפה את שבב H200 שמכפיל ביצועים. האיחוד האירופי אישר רגולציה חדשה שמחייבת שקיפות מלאה במודלי AI. בנוסף, Apple השיקה את Apple Intelligence 2.0 עם שילוב עמוק יותר ב-iOS.",
+      "trends": [
+        {
+          "number": 1,
+          "emoji": "🇨🇳",
+          "title": "DeepSeek V3 - התשובה הסינית",
+          "description": "DeepSeek V3 מציג ביצועים תחרותיים ל-GPT-4 במחיר נמוך משמעותית. המודל מתבסס על ארכיטקטורת MoE (Mixture of Experts) ומציע API בחינם למפתחים.",
+          "sources": [
+            { "type": "YouTube", "title": "DeepSeek V3 - China's Answer to GPT-4", "url": "https://youtube.com/watch?v=example12" },
+            { "type": "Telegram", "title": "AI News - DeepSeek Benchmark Results", "url": "https://t.me/example3" }
+          ]
+        },
+        {
+          "number": 2,
+          "emoji": "⚡",
+          "title": "NVIDIA H200 - הדור הבא של שבבי AI",
+          "description": "NVIDIA חשפה את H200 עם זיכרון HBM3e בנפח 141GB, שמאפשר הרצה של מודלים גדולים יותר על שבב בודד. הביצועים: פי 2 מ-H100 במשימות inference.",
+          "sources": [
+            { "type": "YouTube", "title": "NVIDIA H200 vs H100 - Worth the Upgrade?", "url": "https://youtube.com/watch?v=example13" }
+          ]
+        },
+        {
+          "number": 3,
+          "emoji": "⚖️",
+          "title": "רגולציית AI חדשה באירופה",
+          "description": "האיחוד האירופי אישר את EU AI Act Phase 2 שמחייב חברות לחשוף את מקורות הדאטה, ארכיטקטורת המודל, ותוצאות בדיקות בטיחות. החוק ייכנס לתוקף ביולי 2026.",
+          "sources": [
+            { "type": "YouTube", "title": "EU AI Act Phase 2 - What It Means for Developers", "url": "https://youtube.com/watch?v=example14" }
+          ]
+        }
+      ],
+      "recommendations": [
+        "מדריך: איך להשתמש ב-DeepSeek V3 API",
+        "השוואת עלויות: שבבי AI מ-NVIDIA, AMD ו-Google",
+        "מה המשמעות של EU AI Act לסטארטאפים ישראליים"
+      ],
+      "images": {
+        "hero": "images/hero/2026-01-22.jpg",
+        "featured": "images/articles/2026-01-22.jpg",
+        "thumbnail": "images/thumbnails/2026-01-22.jpg"
+      },
+      "readingTime": "5 דקות קריאה"
+    }
+  ]
+}
