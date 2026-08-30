@@ -7,33 +7,13 @@
   <meta name="description" content="ארכיון כל המאמרים והמגמות בתחום ה-AI">
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Fonts served from this site. They used to come from Google, so every
+       visit disclosed the reader's IP before a headline appeared. -->
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            gold: '#C9A84C',
-            'gold-light': '#E8D48B',
-            dark: '#0A0A0A',
-            cream: '#FAFAFA',
-            'warm-gray': '#F5F3EF',
-            charcoal: '#1A1A1A',
-          },
-          fontFamily: {
-            display: ['Playfair Display', 'serif'],
-            body: ['Inter', 'sans-serif'],
-            accent: ['Cormorant Garamond', 'serif'],
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Built stylesheet instead of the Tailwind play CDN, a development tool
+       that pulled a script from a third party on every load. -->
+  <link rel="stylesheet" href="assets/css/tailwind.css">
 
   <!-- Custom Styles -->
   <link rel="stylesheet" href="css/styles.css">
@@ -52,7 +32,7 @@
           <a href="archive.html" class="text-sm tracking-[0.15em] uppercase text-gold">ארכיון</a>
           <a href="about.html" class="text-sm tracking-[0.15em] uppercase text-white/80 hover:text-gold transition-colors duration-300">אודות</a>
         </div>
-        <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-2 z-50">
+        <button id="menu-toggle" aria-label="פתח תפריט ניווט" aria-expanded="false" class="md:hidden flex flex-col gap-1.5 p-2 z-50">
           <span class="menu-line w-6 h-[1.5px] bg-white"></span>
           <span class="menu-line w-6 h-[1.5px] bg-white"></span>
           <span class="menu-line w-4 h-[1.5px] bg-white mr-auto"></span>
@@ -125,15 +105,24 @@
           <a href="archive.html" class="text-white/50 text-sm tracking-[0.1em] hover:text-gold transition-colors">ארכיון</a>
           <a href="about.html" class="text-white/50 text-sm tracking-[0.1em] hover:text-gold transition-colors">אודות</a>
         </div>
-        <p class="text-white/30 text-xs tracking-[0.1em]">© 2026 AI News Engine</p>
+        <p class="text-white/60 text-xs tracking-[0.1em]">© 2026 AI News Engine</p>
       </div>
       <div class="w-full h-[1px] bg-white/10 mt-10"></div>
-      <p class="text-white/20 text-xs text-center mt-6 tracking-[0.15em]">POWERED BY CLAUDE CODE SKILLS</p>
+      <p class="text-white/60 text-xs text-center mt-6 tracking-[0.15em]">POWERED BY CLAUDE CODE SKILLS</p>
+    </div>
+      <div class="ai-disclosure">
+      <p><b>כל התוכן באתר נוצר בסיוע בינה מלאכותית ואינו עיתונאות.</b> הכתבות אינן כוללות קישור למקור ולא עברו אימות עצמאי — יש לבדוק כל קביעה לפני הסתמכות עליה.</p>
+      <p><a href="privacy.html">מדיניות פרטיות</a> · <a href="terms.html">תנאי שימוש</a> · <a href="accessibility.html">הצהרת נגישות</a></p>
     </div>
   </footer>
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
   <script src="js/archive.js"></script>
+<style>
+.ai-disclosure{max-width:70ch;margin:28px auto 0;padding-top:20px;text-align:center;font-size:.82rem;line-height:1.85;color:#cfcfcf;border-top:1px solid rgba(255,255,255,.15)}
+.ai-disclosure p{margin:0 0 8px}
+.ai-disclosure a{color:#E8D48B;text-decoration:underline;margin:0 2px}
+</style>
 </body>
 </html>
